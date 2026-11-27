@@ -1,0 +1,4 @@
+E001;Mateo Paredes;18;19;20
+E002;Christian Perez;14;14;14
+E003;Maria Torres;8;10;12
+E004;Abel Lopez;16;15;17
